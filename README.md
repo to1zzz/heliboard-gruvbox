@@ -8,11 +8,11 @@ Because there wasn't one. Now there is.
 
 | Theme | Preview |
 |:---|:---:|
-| [Gruvbox Dark](themes/Gruvbox-Dark) | <img src="Screenshots/Gruvbox-Dark.jpg" width="220"> |
-| [Gruvbox Dark Hard](themes/Gruvbox-Dark-Hard) | <img src="Screenshots/Gruvbox-Dark-Hard.jpg" width="220"> |
-| [Gruvbox Dark Soft](themes/Gruvbox-Dark-Soft) | <img src="Screenshots/Gruvbox-Dark-Soft.jpg" width="220"> |
-| [Gruvbox Light](themes/Gruvbox-Light) | <img src="Screenshots/Gruvbox-Light.jpg" width="220"> |
-| [Gruvbox Light Hard](themes/Gruvbox-Light-Hard) | <img src="Screenshots/Gruvbox-Light-Hard.png" width="220"> |
+| [Gruvbox Dark](themes/Gruvbox-Dark.json) | <img src="Screenshots/Gruvbox-Dark.jpg" width="220"> |
+| [Gruvbox Dark Hard](themes/Gruvbox-Dark-Hard.json) | <img src="Screenshots/Gruvbox-Dark-Hard.jpg" width="220"> |
+| [Gruvbox Dark Soft](themes/Gruvbox-Dark-Soft.json) | <img src="Screenshots/Gruvbox-Dark-Soft.jpg" width="220"> |
+| [Gruvbox Light](themes/Gruvbox-Light.json) | <img src="Screenshots/Gruvbox-Light.jpg" width="220"> |
+| [Gruvbox Light Hard](themes/Gruvbox-Light-Hard.json) | <img src="Screenshots/Gruvbox-Light-Hard.png" width="220"> |
 
 ## Themes
 
