@@ -1,0 +1,13 @@
+{
+  "name": "Gruvbox Light",
+  "moreColors": 0,
+  "colors": {
+    "background":      { "first": -265785,   "second": false },
+    "keys":            { "first": -1320014,  "second": false },
+    "functional_keys": { "first": -2767711,  "second": false },
+    "spacebar":        { "first": -2767711,  "second": false },
+    "text":            { "first": -12830666, "second": false },
+    "hint_text":       { "first": -8622236,  "second": false },
+    "accent":          { "first": -5293565,  "second": false }
+  }
+}
