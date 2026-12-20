@@ -6,25 +6,13 @@ Because there wasn't one. Now there is.
 
 ## Gallery
 
-### Dark
-
-![Gruvbox Dark](Screenshots/Gruvbox-Dark.jpg)
-
-### Dark Hard
-
-![Gruvbox Dark Hard](Screenshots/Gruvbox-Dark-Hard.jpg)
-
-### Dark Soft
-
-![Gruvbox Dark Soft](Screenshots/Gruvbox-Dark-Soft.jpg)
-
-### Light
-
-![Gruvbox Light](Screenshots/Gruvbox-Light.jpg)
-
-### Light Hard
-
-![Gruvbox Light Hard](Screenshots/Gruvbox-Light-Hard.png)
+| Theme | Preview |
+|---|---|
+| **Gruvbox Dark** | <img src="Screenshots/Gruvbox-Dark.jpg" width="240"> |
+| **Gruvbox Dark Hard** | <img src="Screenshots/Gruvbox-Dark-Hard.jpg" width="240"> |
+| **Gruvbox Dark Soft** | <img src="Screenshots/Gruvbox-Dark-Soft.jpg" width="240"> |
+| **Gruvbox Light** | <img src="Screenshots/Gruvbox-Light.jpg" width="240"> |
+| **Gruvbox Light Hard** | <img src="Screenshots/Gruvbox-Light-Hard.png" width="240"> |
 
 ## Themes
 
