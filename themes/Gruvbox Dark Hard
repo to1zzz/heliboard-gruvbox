@@ -1,0 +1,13 @@
+{
+  "name": "Gruvbox Dark Hard",
+  "moreColors": 0,
+  "colors": {
+    "background":      { "first": -14868447, "second": false },
+    "keys":            { "first": -14145496, "second": false },
+    "functional_keys": { "first": -12830666, "second": false },
+    "spacebar":        { "first": -12830666, "second": false },
+    "text":            { "first": -2767711,  "second": false },
+    "hint_text":       { "first": -5727868,  "second": false },
+    "accent":          { "first": -98279,    "second": false }
+  }
+}
