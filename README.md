@@ -4,6 +4,28 @@ Gruvbox color themes for [HeliBoard](https://github.com/HeliBoard/HeliBoard), ba
 
 Because there wasn't one. Now there is.
 
+## Gallery
+
+### Dark
+
+![Gruvbox Dark](Screenshots/ИМЯ_ФАЙЛА)
+
+### Dark Hard
+
+![Gruvbox Dark Hard](Screenshots/ИМЯ_ФАЙЛА)
+
+### Dark Soft
+
+![Gruvbox Dark Soft](Screenshots/ИМЯ_ФАЙЛА)
+
+### Light
+
+![Gruvbox Light](Screenshots/ИМЯ_ФАЙЛА)
+
+### Light Hard
+
+![Gruvbox Light Hard](Screenshots/ИМЯ_ФАЙЛА)
+
 ## Themes
 
 Five carefully tuned variants covering both dark and light environments.
