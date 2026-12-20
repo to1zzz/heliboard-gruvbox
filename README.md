@@ -8,23 +8,23 @@ Because there wasn't one. Now there is.
 
 ### Dark
 
-![Gruvbox Dark](Screenshots/ИМЯ_ФАЙЛА)
+![Gruvbox Dark](Screenshots/Gruvbox-Dark.jpg)
 
 ### Dark Hard
 
-![Gruvbox Dark Hard](Screenshots/ИМЯ_ФАЙЛА)
+![Gruvbox Dark Hard](Screenshots/Gruvbox-Dark-Hard.jpg)
 
 ### Dark Soft
 
-![Gruvbox Dark Soft](Screenshots/ИМЯ_ФАЙЛА)
+![Gruvbox Dark Soft](Screenshots/Gruvbox-Dark-Soft.jpg)
 
 ### Light
 
-![Gruvbox Light](Screenshots/ИМЯ_ФАЙЛА)
+![Gruvbox Light](Screenshots/Gruvbox-Light.jpg)
 
 ### Light Hard
 
-![Gruvbox Light Hard](Screenshots/ИМЯ_ФАЙЛА)
+![Gruvbox Light Hard](Screenshots/Gruvbox-Light-Hard.png)
 
 ## Themes
 
