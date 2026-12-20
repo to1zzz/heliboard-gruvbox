@@ -1,37 +1,52 @@
 # HeliBoard Gruvbox
 
-[Gruvbox](https://github.com/morhetz/gruvbox) color themes for [HeliBoard](https://github.com/HeliBoard/HeliBoard) keyboard.
+Gruvbox color themes for [HeliBoard](https://github.com/HeliBoard/HeliBoard), based on the original [Gruvbox](https://github.com/morhetz/gruvbox) color scheme.
 
 Because there wasn't one. Now there is.
 
 ## Themes
 
+Five carefully tuned variants covering both dark and light environments.
+
 | Variant | Background | Keys | Text | Accent |
 |---|---|---|---|---|
-| **Dark** | `#282828` | `#3c3836` | `#d5c4a1` | `#fe8019` |
+| **Dark** | `#282828` | `#3c3836` | `#ebdbb2` | `#fe8019` |
 | **Dark Hard** | `#1d2021` | `#282828` | `#d5c4a1` | `#fe8019` |
 | **Dark Soft** | `#32302f` | `#3c3836` | `#d5c4a1` | `#fe8019` |
 | **Light** | `#fbf1c7` | `#ebdbb2` | `#3c3836` | `#af3a03` |
 | **Light Hard** | `#f9f5d7` | `#fbf1c7` | `#3c3836` | `#af3a03` |
 
+All themes use the characteristic warm Gruvbox palette, with carefully selected foreground, background, and accent colors.
+
 ## Installation
 
-1. Copy the contents of the desired `.json` file from `themes/`.
-2. Open HeliBoard → **Settings → Appearance → Colors**.
-3. Tap the menu (⋮) → **Load / Import**.
-4. Paste the JSON and confirm.
-5. Select the theme from the list.
+1. Navigate to `themes/` and open the desired `.json` file.
+2. Copy its contents.
+3. Open HeliBoard → **Settings → Appearance → Colors**.
+4. Open the menu (⋮) and select **Load / Import**.
+5. Paste the JSON and confirm.
+6. Select the imported theme.
 
-> **Note:** If colors look wrong after import, fully close HeliBoard and reopen it, then re-select the theme. HeliBoard sometimes caches the previous palette.
+> **Note:** If the colors don't update correctly after importing, fully close and reopen HeliBoard, then reselect the theme. The application may retain cached color values.
 
 ## Compatibility
 
-Tested on HeliBoard 2.x. Should work on any version that supports the JSON color import format.
+Tested with HeliBoard 2.x.
+
+The themes use HeliBoard's JSON color import format and should work with other versions supporting the same format.
 
 ## Contributing
 
-PRs welcome — especially for other Gruvbox variants (material, mix) or fixes for newer HeliBoard versions.
+Contributions are welcome!
+
+Ideas for future additions:
+- Gruvbox Material
+- Gruvbox Mix
+- Additional palette refinements
+- Compatibility fixes for newer HeliBoard releases
+
+Feel free to open an issue or submit a pull request.
 
 ## License
 
-MIT — do whatever you want.
+MIT. See [LICENSE](LICENSE).
